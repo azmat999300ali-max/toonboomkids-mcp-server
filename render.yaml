@@ -1,3 +1,4 @@
+
 services:
   - type: web
     name: toonboomkids-mcp
@@ -5,4 +6,4 @@ services:
     plan: free
     buildCommand: npm install
     startCommand: npm start
-    healthCheckPath: /
+    healthCheckPath: /health
