@@ -1,4 +1,8 @@
 
+app.get("/.well-known/muse-challenge/451bcf0969937b4fe3d54007f3f10980b294bb9f82dd4fadb0ea4540e871be17", (req, res) => {
+  res.type("text/plain").send("muse-challenge=451bcf0969937b4fe3d54007f3f10980b294bb9f82dd4fadb0ea4540e871be17");
+});
+
 
 import express from "express";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
