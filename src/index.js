@@ -1,10 +1,3 @@
-app.get("/.well-known/muse-challenge/451...", 
-  res.type("text/plain").send("muse-chal...");
-});
-app.use(express.json());
-app.get("/.well-known/muse-challenge/451bcf0969937b4fe3d54007f3f10980b294bb9f82dd4fadb0ea4540e871be17", (req, res) => {
-  res.type("text/plain").send("muse-challenge=451bcf0969937b4fe3d54007f3f10980b294bb9f82dd4fadb0ea4540e871be17");
-});
 import express from "express";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
@@ -14,6 +7,10 @@ const app = express();
 app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
+
+app.get("/.well-known/muse-challenge/6733bae03af22ab454faee360460ae73a6a2f9feb4b9990a60d755b2675da974", (req, res) => {
+  res.status(200).type("text/plain").send("muse-challenge=6733bae03af22ab454faee360460ae73a6a2f9feb4b9990a60d755b2675da974");
+});
 
 function makePrompt(title, details) {
   return {
